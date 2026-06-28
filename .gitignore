@@ -1,0 +1,24 @@
+# Build artifacts (objects + flags stamp) and experiment binaries.
+build/
+.cache/
+compile_commands.json
+# LLM
+.claude
+.agents
+# Build artifacts (already covered by build/)
+# Object files
+*.o
+*.a
+*.so
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+# Runtime / profiling
+*.prof
+perf.data
+perf.data.old
+vgcore.*
